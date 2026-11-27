@@ -13,11 +13,11 @@ I love building AI products end to end, and I share the useful parts as open sou
 ### 📝 Recently learned
 
 <!-- til starts -->
-- [A training run on a cloud notebook that survives a disconnect](https://github.com/Mohamedrasheq/til/blob/main/training/resumable-training-on-a-cloud-notebook.md) - 2026-11-21
-- [A 10% share of the old data keeps the old skill](https://github.com/Mohamedrasheq/til/blob/main/training/small-share-of-old-data-keeps-a-skill.md) - 2026-11-21
-- [Comparing loss across models with different tokenizers](https://github.com/Mohamedrasheq/til/blob/main/evals/loss-per-character-across-tokenizers.md) - 2026-11-21
-- [Testing a language model's grammar with minimal pairs](https://github.com/Mohamedrasheq/til/blob/main/evals/minimal-pairs-grammar-test.md) - 2026-11-21
-- [Scoring a base model on multiple-choice tests without generating text](https://github.com/Mohamedrasheq/til/blob/main/evals/multiple-choice-by-log-prob.md) - 2026-11-21
+- [Finding test receipts that also sit in train, without downloading the images](https://github.com/Mohamedrasheq/til/blob/main/evals/finding-test-leaks-from-the-zip-index.md) - 2026-11-27
+- [Not printed on the receipt means empty, never a guess](https://github.com/Mohamedrasheq/til/blob/main/extraction/not-printed-means-empty.md) - 2026-11-27
+- [Hand-made label fixes that fail loudly when they go stale](https://github.com/Mohamedrasheq/til/blob/main/fine-tuning/label-fixes-that-fail-loudly.md) - 2026-11-27
+- [Most "model mistakes" were label mistakes](https://github.com/Mohamedrasheq/til/blob/main/evals/check-the-image-before-blaming-the-model.md) - 2026-11-27
+- [Long answers loop, and a bigger answer limit doesn't fix it](https://github.com/Mohamedrasheq/til/blob/main/evals/loop-guard-for-cut-off-answers.md) - 2026-11-27
 
 [all notes](https://github.com/Mohamedrasheq/til)
 <!-- til ends -->

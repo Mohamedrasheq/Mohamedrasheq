@@ -28,9 +28,9 @@ I love building AI products end to end, and I share the useful parts as open sou
 ### 🚀 Recent releases
 
 <!-- releases starts -->
+- [scam-shield v2.0.0](https://github.com/Mohamedrasheq/scam-shield/releases/tag/v2.0.0) - 2026-12-01
 - [expense-snap v2.0.0](https://github.com/Mohamedrasheq/expense-snap/releases/tag/v2.0.0) - 2026-11-29
 - [mini-gpt v2.0.0](https://github.com/Mohamedrasheq/mini-gpt/releases/tag/v2.0.0) - 2026-11-21
-- [scam-shield v1.1.0](https://github.com/Mohamedrasheq/scam-shield/releases/tag/v1.1.0) - 2026-11-16
 <!-- releases ends -->
 
 </td>

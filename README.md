@@ -13,11 +13,11 @@ I love building AI products end to end, and I share the useful parts as open sou
 ### 📝 Recently learned
 
 <!-- til starts -->
-- [Finding test receipts that also sit in train, without downloading the images](https://github.com/Mohamedrasheq/til/blob/main/evals/finding-test-leaks-from-the-zip-index.md) - 2026-11-27
-- [Not printed on the receipt means empty, never a guess](https://github.com/Mohamedrasheq/til/blob/main/extraction/not-printed-means-empty.md) - 2026-11-27
-- [Hand-made label fixes that fail loudly when they go stale](https://github.com/Mohamedrasheq/til/blob/main/fine-tuning/label-fixes-that-fail-loudly.md) - 2026-11-27
-- [Most "model mistakes" were label mistakes](https://github.com/Mohamedrasheq/til/blob/main/evals/check-the-image-before-blaming-the-model.md) - 2026-11-27
-- [Long answers loop, and a bigger answer limit doesn't fix it](https://github.com/Mohamedrasheq/til/blob/main/evals/loop-guard-for-cut-off-answers.md) - 2026-11-27
+- ["Effective" parameters (per-layer embeddings) vs "active" parameters (MoE)](https://github.com/Mohamedrasheq/til/blob/main/architecture/effective-vs-active-parameters.md) - 2026-12-12
+- [NoPE layers and partial RoPE for very long context](https://github.com/Mohamedrasheq/til/blob/main/architecture/nope-and-partial-rope-for-long-context.md) - 2026-12-12
+- [LoRA rank is the width of a narrow middle between two small tables](https://github.com/Mohamedrasheq/til/blob/main/fine-tuning/lora-rank-as-a-narrow-middle.md) - 2026-12-12
+- [Merging fine-tuned models: average, task vectors and TIES](https://github.com/Mohamedrasheq/til/blob/main/fine-tuning/merging-with-task-vectors.md) - 2026-12-12
+- [QLoRA memory maths, and why you merge into a 16-bit base](https://github.com/Mohamedrasheq/til/blob/main/fine-tuning/qlora-memory-math.md) - 2026-12-12
 
 [all notes](https://github.com/Mohamedrasheq/til)
 <!-- til ends -->

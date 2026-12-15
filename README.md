@@ -13,11 +13,11 @@ I love building AI products end to end, and I share the useful parts as open sou
 ### 📝 Recently learned
 
 <!-- til starts -->
-- ["Effective" parameters (per-layer embeddings) vs "active" parameters (MoE)](https://github.com/Mohamedrasheq/til/blob/main/architecture/effective-vs-active-parameters.md) - 2026-12-12
-- [NoPE layers and partial RoPE for very long context](https://github.com/Mohamedrasheq/til/blob/main/architecture/nope-and-partial-rope-for-long-context.md) - 2026-12-12
-- [LoRA rank is the width of a narrow middle between two small tables](https://github.com/Mohamedrasheq/til/blob/main/fine-tuning/lora-rank-as-a-narrow-middle.md) - 2026-12-12
-- [Merging fine-tuned models: average, task vectors and TIES](https://github.com/Mohamedrasheq/til/blob/main/fine-tuning/merging-with-task-vectors.md) - 2026-12-12
-- [QLoRA memory maths, and why you merge into a 16-bit base](https://github.com/Mohamedrasheq/til/blob/main/fine-tuning/qlora-memory-math.md) - 2026-12-12
+- [The delta rule: write only the difference into the sheet](https://github.com/Mohamedrasheq/til/blob/main/architecture/delta-rule-writes-the-difference.md) - 2026-12-14
+- [Linear layers get word order from fading and a short conv, without RoPE](https://github.com/Mohamedrasheq/til/blob/main/architecture/fading-and-conv-replace-rope.md) - 2026-12-14
+- [Linear attention sheets belong to one text, not to the model](https://github.com/Mohamedrasheq/til/blob/main/architecture/linear-attention-sheets-are-per-text.md) - 2026-12-14
+- [Training runs all tokens of a text at once, but the layers one after another](https://github.com/Mohamedrasheq/til/blob/main/training/training-runs-tokens-in-parallel.md) - 2026-12-14
+- [Why Qwen3.5 mixes 18 linear and 6 full layers: memory at 262K tokens](https://github.com/Mohamedrasheq/til/blob/main/architecture/hybrid-attention-memory-at-262k.md) - 2026-12-14
 
 [all notes](https://github.com/Mohamedrasheq/til)
 <!-- til ends -->

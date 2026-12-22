@@ -13,11 +13,11 @@ I love building AI products end to end, and I share the useful parts as open sou
 ### 📝 Recently learned
 
 <!-- til starts -->
-- [Memory-saving attention features cost quality when the text is short](https://github.com/Mohamedrasheq/til/blob/main/architecture/memory-features-at-short-context.md) - 2026-12-18
-- [Two full-attention layers win back most of what linear attention loses](https://github.com/Mohamedrasheq/til/blob/main/architecture/two-full-layers-rescue-linear-attention.md) - 2026-12-18
-- [How big a benchmark change has to be before it means anything](https://github.com/Mohamedrasheq/til/blob/main/evals/benchmark-noise-from-test-size.md) - 2026-12-18
-- [Track the gap over training to tell a head start from a lasting gain](https://github.com/Mohamedrasheq/til/blob/main/training/head-start-or-lasting-gain.md) - 2026-12-18
-- [Run the baseline twice to learn which differences are real](https://github.com/Mohamedrasheq/til/blob/main/evals/seed-rerun-sets-the-noise-floor.md) - 2026-12-18
+- [Checking my ONNX conversion by rebuilding the public base files first](https://github.com/Mohamedrasheq/til/blob/main/self-hosting/check-an-onnx-converter-on-the-base-model.md) - 2026-12-22
+- [Picking a threshold on validation data, even when the test set prefers another](https://github.com/Mohamedrasheq/til/blob/main/evals/pick-the-threshold-on-val-even-when-test-likes-another.md) - 2026-12-22
+- [The fine-tuned model answered, then kept writing "user ..."](https://github.com/Mohamedrasheq/til/blob/main/fine-tuning/generation-config-stop-token.md) - 2026-12-22
+- [The router said "other" for weather and jokes because training never showed those as routes](https://github.com/Mohamedrasheq/til/blob/main/fine-tuning/missing-data-looked-like-other.md) - 2026-12-22
+- [My fine-tune scored exactly like the base model: the save folder also held the base weights](https://github.com/Mohamedrasheq/til/blob/main/fine-tuning/save-folder-held-the-base-weights.md) - 2026-12-22
 
 [all notes](https://github.com/Mohamedrasheq/til)
 <!-- til ends -->
@@ -28,6 +28,7 @@ I love building AI products end to end, and I share the useful parts as open sou
 ### 🚀 Recent releases
 
 <!-- releases starts -->
+- [qwen3.5-router v1.0.0](https://github.com/Mohamedrasheq/qwen3.5-router/releases/tag/v1.0.0) - 2026-12-22
 - [mini-gpt v3.0.0](https://github.com/Mohamedrasheq/mini-gpt/releases/tag/v3.0.0) - 2026-12-18
 - [scam-shield v2.0.0](https://github.com/Mohamedrasheq/scam-shield/releases/tag/v2.0.0) - 2026-12-01
 - [expense-snap v2.0.0](https://github.com/Mohamedrasheq/expense-snap/releases/tag/v2.0.0) - 2026-11-29

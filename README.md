@@ -13,11 +13,11 @@ I love building AI products end to end, and I share the useful parts as open sou
 ### 📝 Recently learned
 
 <!-- til starts -->
+- [A slow MoE layer was slow from routing, not from the expert math](https://github.com/Mohamedrasheq/til/blob/main/architecture/moe-routing-overhead-not-expert-math.md) - 2026-12-24
+- [MoE beats dense at the same work per token, but not at the same GPU time](https://github.com/Mohamedrasheq/til/blob/main/architecture/moe-wins-per-token-loses-per-gpu-hour.md) - 2026-12-24
+- [Loss-free expert balancing: bias on the scores, and a step sized to the run](https://github.com/Mohamedrasheq/til/blob/main/training/loss-free-bias-placement-and-step.md) - 2026-12-24
 - [Checking my ONNX conversion by rebuilding the public base files first](https://github.com/Mohamedrasheq/til/blob/main/self-hosting/check-an-onnx-converter-on-the-base-model.md) - 2026-12-22
 - [Picking a threshold on validation data, even when the test set prefers another](https://github.com/Mohamedrasheq/til/blob/main/evals/pick-the-threshold-on-val-even-when-test-likes-another.md) - 2026-12-22
-- [The fine-tuned model answered, then kept writing "user ..."](https://github.com/Mohamedrasheq/til/blob/main/fine-tuning/generation-config-stop-token.md) - 2026-12-22
-- [The router said "other" for weather and jokes because training never showed those as routes](https://github.com/Mohamedrasheq/til/blob/main/fine-tuning/missing-data-looked-like-other.md) - 2026-12-22
-- [My fine-tune scored exactly like the base model: the save folder also held the base weights](https://github.com/Mohamedrasheq/til/blob/main/fine-tuning/save-folder-held-the-base-weights.md) - 2026-12-22
 
 [all notes](https://github.com/Mohamedrasheq/til)
 <!-- til ends -->

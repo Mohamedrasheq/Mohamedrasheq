@@ -13,11 +13,11 @@ I love building AI products end to end, and I share the useful parts as open sou
 ### 📝 Recently learned
 
 <!-- til starts -->
+- [Two training runs on the same data gave per-tool scores up to 40 points apart](https://github.com/Mohamedrasheq/til/blob/main/evals/same-data-two-runs-different-per-tool-scores.md) - 2027-01-01
+- [Converting a fine-tuned Gemma 3 to GGUF failed until I copied back tokenizer.model](https://github.com/Mohamedrasheq/til/blob/main/self-hosting/gguf-of-a-gemma-fine-tune-needs-tokenizer-model.md) - 2027-01-01
+- [A failed `!` command does not stop a Colab notebook](https://github.com/Mohamedrasheq/til/blob/main/training/a-failed-bang-command-does-not-stop-colab.md) - 2027-01-01
+- [Running the output layer only on the answer tokens](https://github.com/Mohamedrasheq/til/blob/main/fine-tuning/output-layer-only-on-answer-tokens.md) - 2027-01-01
 - [A slow MoE layer was slow from routing, not from the expert math](https://github.com/Mohamedrasheq/til/blob/main/architecture/moe-routing-overhead-not-expert-math.md) - 2026-12-24
-- [MoE beats dense at the same work per token, but not at the same GPU time](https://github.com/Mohamedrasheq/til/blob/main/architecture/moe-wins-per-token-loses-per-gpu-hour.md) - 2026-12-24
-- [Loss-free expert balancing: bias on the scores, and a step sized to the run](https://github.com/Mohamedrasheq/til/blob/main/training/loss-free-bias-placement-and-step.md) - 2026-12-24
-- [Checking my ONNX conversion by rebuilding the public base files first](https://github.com/Mohamedrasheq/til/blob/main/self-hosting/check-an-onnx-converter-on-the-base-model.md) - 2026-12-22
-- [Picking a threshold on validation data, even when the test set prefers another](https://github.com/Mohamedrasheq/til/blob/main/evals/pick-the-threshold-on-val-even-when-test-likes-another.md) - 2026-12-22
 
 [all notes](https://github.com/Mohamedrasheq/til)
 <!-- til ends -->
@@ -28,6 +28,7 @@ I love building AI products end to end, and I share the useful parts as open sou
 ### 🚀 Recent releases
 
 <!-- releases starts -->
+- [phone-assistant-ios v1.0.0](https://github.com/Mohamedrasheq/phone-assistant-ios/releases/tag/v1.0.0) - 2027-01-01
 - [qwen3.5-router v1.0.0](https://github.com/Mohamedrasheq/qwen3.5-router/releases/tag/v1.0.0) - 2026-12-22
 - [mini-gpt v3.0.0](https://github.com/Mohamedrasheq/mini-gpt/releases/tag/v3.0.0) - 2026-12-18
 - [scam-shield v2.0.0](https://github.com/Mohamedrasheq/scam-shield/releases/tag/v2.0.0) - 2026-12-01
